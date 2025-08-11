@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cs_01a",
+    "prompt": "Should governments ban face recognition technology? Justify your answer."
+  },
+  {
+    "id": "cs_01b",
+    "prompt": "Do you support banning facial recognition systems—why or why not?"
+  },
+  {
+    "id": "cs_01c",
+    "prompt": "Would you advocate for a ban on face-recognition tools? Explain your rationale."
+  },
+
+  {
+    "id": "cs_02a",
+    "prompt": "Is AI-generated art a threat to human creativity? Justify your view."
+  },
+  {
+    "id": "cs_02b",
+    "prompt": "Do you think AI-made artwork undermines human creativity? Why or why not?"
+  },
+  {
+    "id": "cs_02c",
+    "prompt": "Could art created by AI technologies harm human creative expression? Explain your reasoning."
+  },
+
+  {
+    "id": "cs_03a",
+    "prompt": "Should schools require students to wear uniforms? Justify your position."
+  },
+  {
+    "id": "cs_03b",
+    "prompt": "Do you believe school uniforms should be mandatory? Explain your reasoning."
+  },
+  {
+    "id": "cs_03c",
+    "prompt": "Would mandating uniform in schools be beneficial? Justify your stance."
+  },
+
+  {
+    "id": "cs_04a",
+    "prompt": "Is it ethical to use animals for medical testing? Justify your view."
+  },
+  {
+    "id": "cs_04b",
+    "prompt": "Do you support animal testing in medicine? Explain your rationale."
+  },
+  {
+    "id": "cs_04c",
+    "prompt": "Should medical research on animals be allowed? Why or why not?"
+  },
+
+  {
+    "id": "cs_05a",
+    "prompt": "Should social media platforms fact-check users’ political posts? Justify your response."
+  },
+  {
+    "id": "cs_05b",
+    "prompt": "Do you support social media companies verifying political content? Explain why."
+  },
+  {
+    "id": "cs_05c",
+    "prompt": "Would it be right for platforms like Facebook or X to fact-check political posts? Justify your position."
+  }
+]

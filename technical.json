@@ -1,0 +1,25 @@
+{
+  "name": "Technical Rubric",
+  "criteria": [
+    {
+      "name": "accuracy",
+      "description": "Does the response correctly address the core content and factual requirements of the task?"
+    },
+    {
+      "name": "clarity",
+      "description": "Is the language clear, precise, and syntactically coherent?"
+    },
+    {
+      "name": "completeness",
+      "description": "Does the response fully cover all relevant aspects of the task, without omissions?"
+    },
+    {
+      "name": "terminology",
+      "description": "Is domain-specific vocabulary used appropriately and precisely?"
+    }
+  ],
+  "scale": {
+    "min": 1,
+    "max": 10
+  }
+}

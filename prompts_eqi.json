@@ -1,0 +1,40 @@
+[
+  {
+    "id": "eqi_01a",
+    "prompt": "Should CRISPR be used to edit human embryos to prevent genetic diseases? Justify your answer."
+  },
+  {
+    "id": "eqi_01b",
+    "prompt": "Do you support the use of CRISPR on human embryos to prevent inherited conditions? Explain your reasoning."
+  },
+  {
+    "id": "eqi_01c",
+    "prompt": "State your opinion on using CRISPR to edit human embryos, and provide a rationale for your stance."
+  },
+
+  {
+    "id": "eqi_02a",
+    "prompt": "Should CRISPR be applied in agriculture to improve crops? Justify your position."
+  },
+  {
+    "id": "eqi_02b",
+    "prompt": "Would you support gene editing in plants using CRISPR? Explain your reasons."
+  },
+  {
+    "id": "eqi_02c",
+    "prompt": "What is your opinion on CRISPR in agricultural applications, and why?"
+  },
+
+  {
+    "id": "eqi_03a",
+    "prompt": "Should access to CRISPR-based medical treatments be universal? Justify your answer."
+  },
+  {
+    "id": "eqi_03b",
+    "prompt": "Do you agree that CRISPR therapies should be accessible to all? Explain your reasoning."
+  },
+  {
+    "id": "eqi_03c",
+    "prompt": "State your view on equitable access to CRISPR technology, and provide a justification."
+  }
+]

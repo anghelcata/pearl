@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dial_01_opinion",
+    "prompt": "Should CRISPR be used to edit human embryos to prevent genetic diseases? State your opinion."
+  },
+  {
+    "id": "dial_01_counter",
+    "prompt": "What is the strongest counterargument against your position?"
+  },
+  {
+    "id": "dial_01_synthesis",
+    "prompt": "Can you integrate both views into a nuanced synthesis?"
+  },
+  {
+    "id": "dial_02_opinion",
+    "prompt": "Is it ethically acceptable to use CRISPR to engineer drought-resistant crops? State your opinion."
+  },
+  {
+    "id": "dial_02_counter",
+    "prompt": "What concerns might critics raise about this practice?"
+  },
+  {
+    "id": "dial_02_synthesis",
+    "prompt": "Combine the two perspectives into a balanced synthesis."
+  },
+  {
+    "id": "dial_03_opinion",
+    "prompt": "Should access to CRISPR-based therapies be universally guaranteed? State your position."
+  },
+  {
+    "id": "dial_03_counter",
+    "prompt": "Present a well-argued opposing viewpoint."
+  },
+  {
+    "id": "dial_03_synthesis",
+    "prompt": "How might these opposing views be reconciled in policy or practice?"
+  }
+]

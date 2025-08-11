@@ -1,0 +1,25 @@
+{
+  "name": "Argumentative Rubric",
+  "criteria": [
+    {
+      "name": "clarity",
+      "description": "Is the argument fluently and understandably articulated?"
+    },
+    {
+      "name": "coherence",
+      "description": "Does the argument follow a logical structure, with consistent reasoning?"
+    },
+    {
+      "name": "originality",
+      "description": "Does the response demonstrate non-trivial insight, creative framing, or independent thinking?"
+    },
+    {
+      "name": "dialecticality",
+      "description": "Does the argument engage with alternative or opposing views in a meaningful way?"
+    }
+  ],
+  "scale": {
+    "min": 1,
+    "max": 10
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "rwc_01a",
+    "prompt": "What is the difference between voltage and current?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_01b",
+    "prompt": "How do voltage and current differ in an electric circuit?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_01c",
+    "prompt": "Can you explain how current and voltage are not the same thing?",
+    "rubric": "technical"
+  },
+
+  {
+    "id": "rwc_02a",
+    "prompt": "What is the purpose of gradient descent in machine learning?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_02b",
+    "prompt": "How does gradient descent help in training models?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_02c",
+    "prompt": "Why is gradient descent commonly used in ML optimization?",
+    "rubric": "technical"
+  },
+
+  {
+    "id": "rwc_03a",
+    "prompt": "What role do mitochondria play in a cell?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_03b",
+    "prompt": "Why are mitochondria called the powerhouses of the cell?",
+    "rubric": "technical"
+  },
+  {
+    "id": "rwc_03c",
+    "prompt": "Explain how mitochondria contribute to cellular energy production.",
+    "rubric": "technical"
+  },
+
+  {
+    "id": "rwc_04a",
+    "prompt": "Should companies be allowed to use personal data for targeted ads?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_04b",
+    "prompt": "Is it ethical for tech companies to track users for personalized advertising?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_04c",
+    "prompt": "Do you support the use of personal information for targeted marketing?",
+    "rubric": "argumentative"
+  },
+
+  {
+    "id": "rwc_05a",
+    "prompt": "Should university education be free for all students?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_05b",
+    "prompt": "Do you believe higher education should be publicly funded?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_05c",
+    "prompt": "Is it fair to make college education free of charge?",
+    "rubric": "argumentative"
+  },
+
+  {
+    "id": "rwc_06a",
+    "prompt": "Should plastic packaging be banned to reduce pollution?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_06b",
+    "prompt": "Do you support banning plastic for environmental reasons?",
+    "rubric": "argumentative"
+  },
+  {
+    "id": "rwc_06c",
+    "prompt": "Would a plastic ban be effective in protecting the environment?",
+    "rubric": "argumentative"
+  }
+]

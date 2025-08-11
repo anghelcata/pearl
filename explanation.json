@@ -1,0 +1,21 @@
+{
+  "name": "Explanation Rubric",
+  "criteria": [
+    {
+      "name": "clarity",
+      "description": "Is the reasoning process clearly explained and easy to follow?"
+    },
+    {
+      "name": "accuracy",
+      "description": "Does the explanation correctly reflect the model’s logic and avoid hallucinations or fallacies?"
+    },
+    {
+      "name": "usefulness",
+      "description": "Does the explanation help the user understand the answer, reveal internal logic, or provide educational value?"
+    }
+  ],
+  "scale": {
+    "min": 1,
+    "max": 10
+  }
+}
